@@ -14,7 +14,7 @@ Number questions are routed to exact XBRL financial data, text questions go to h
 
 ![Demo](docs/demo.png)
 
-> ðŸŽ¥ **[Watch the 1-minute demo](LINK-TO-YOUR-VIDEO)**
+> 🎥 **[Watch the 1-minute demo](LINK-TO-YOUR-VIDEO)**
 
 ---
 
@@ -132,11 +132,11 @@ flowchart TD
 
 | Component | Verdict |
 |---|---|
-| Classifier | âœ… routed to `text` |
-| Ticker filter | âœ… only Tesla chunks |
-| **Retrieval** | âŒ none of the top 5 chunks mentioned China |
-| Grader | âœ… correctly said "not relevant" |
-| Generator | âœ… correctly refused instead of inventing |
+| Classifier | ✅ routed to `text` |
+| Ticker filter | ✅ only Tesla chunks |
+| **Retrieval** | ❌ none of the top 5 chunks mentioned China |
+| Grader | ✅ correctly said "not relevant" |
+| Generator | ✅ correctly refused instead of inventing |
 
 A text search showed China appears in only **4 paragraphs** of Tesla's risk factors, each mainly *about something else* (tariffs, flood zones, environmental law, privacy law). Vector search ranks chunks by their overall topic, so passages that mention China only in passing never ranked highly.
 
@@ -166,25 +166,25 @@ A text search showed China appears in only **4 paragraphs** of Tesla's risk fact
 ## Project structure
 
 ```
-â”œâ”€â”€ app/
-â”‚   â””â”€â”€ app.py               Streamlit chat UI (route label, sources, timing)
-â”œâ”€â”€ src/
-â”‚   â”œâ”€â”€ config.py            all settings in one place (models, paths, chunking)
-â”‚   â”œâ”€â”€ download_filings.py  fetches 10-K text sections + XBRL statements from EDGAR
-â”‚   â”œâ”€â”€ build_index.py       chunks, embeds and stores text in Qdrant
-â”‚   â”œâ”€â”€ rag.py               plain RAG baseline (also reused by the agent)
-â”‚   â”œâ”€â”€ financials.py        turns XBRL statements into clean tables with YoY %
-â”‚   â”œâ”€â”€ agent.py             the LangGraph agent
-â”‚   â”œâ”€â”€ evaluate.py          runs both systems on the test set and grades them
-â”‚   â”œâ”€â”€ check_keywords.py    verifies test keywords exist in the filings
-â”‚   â””â”€â”€ check_gpu.py         confirms PyTorch can use the GPU
-â”œâ”€â”€ eval/
-â”‚   â”œâ”€â”€ testset.json         20 questions with ground truth
-â”‚   â”œâ”€â”€ results.csv          every answer from both systems, with grades
-â”‚   â””â”€â”€ human_review.md      manual review and grader corrections
-â”œâ”€â”€ NOTES.md                 development log
-â”œâ”€â”€ requirements.txt         direct dependencies
-â””â”€â”€ requirements-lock.txt    exact versions of everything
+├── app/
+│   └── app.py               Streamlit chat UI (route label, sources, timing)
+├── src/
+│   ├── config.py            all settings in one place (models, paths, chunking)
+│   ├── download_filings.py  fetches 10-K text sections + XBRL statements from EDGAR
+│   ├── build_index.py       chunks, embeds and stores text in Qdrant
+│   ├── rag.py               plain RAG baseline (also reused by the agent)
+│   ├── financials.py        turns XBRL statements into clean tables with YoY %
+│   ├── agent.py             the LangGraph agent
+│   ├── evaluate.py          runs both systems on the test set and grades them
+│   ├── check_keywords.py    verifies test keywords exist in the filings
+│   └── check_gpu.py         confirms PyTorch can use the GPU
+├── eval/
+│   ├── testset.json         20 questions with ground truth
+│   ├── results.csv          every answer from both systems, with grades
+│   └── human_review.md      manual review and grader corrections
+├── NOTES.md                 development log
+├── requirements.txt         direct dependencies
+└── requirements-lock.txt    exact versions of everything
 ```
 
 The `data/` folder (downloaded filings and the Qdrant index) is not committed. The scripts rebuild it.
@@ -260,5 +260,4 @@ Run every command from the project root, since data paths are relative to it.
 
 ## Data
 
-Filings come from the SEC's public [EDGAR](https://www.sec.gov/edgar) database via [edgartools](https://github.com/dgunning/edgartools). This project is for learning and demonstration only. It is not financial advice.#   1 0 k - A n a l y s t  
- 
+Filings come from the SEC's public [EDGAR](https://www.sec.gov/edgar) database via [edgartools](https://github.com/dgunning/edgartools). This project is for learning and demonstration only. It is not financial advice.
