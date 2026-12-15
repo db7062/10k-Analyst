@@ -14,7 +14,11 @@ Number questions are routed to exact XBRL financial data, text questions go to h
 
 ![Demo](docs/demo.png)
 
-> 🎥 **[Watch the 1-minute demo](LINK-TO-YOUR-VIDEO)**
+> 🎥 **[Watch the 1-minute demo] 
+
+https://github.com/user-attachments/assets/8a3a3b37-9518-4d49-9938-21d8d69671ce
+
+**
 
 ---
 
