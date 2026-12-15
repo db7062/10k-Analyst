@@ -1,0 +1,7 @@
+langchain
+langgraph
+langchain-ollama 
+langchain-qdrant
+qdrant-client
+edgartools
+streamlit

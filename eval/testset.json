@@ -1,0 +1,25 @@
+[
+  {"id": 1,  "category": "numeric_easy", "type": "number",  "question": "What was NVIDIA's total revenue in its most recent fiscal year?", "expected": [215.94]},
+  {"id": 2,  "category": "numeric_easy", "type": "number",  "question": "What was Apple's net income in its latest fiscal year?", "expected": [132.18]},
+  {"id": 3,  "category": "numeric_easy", "type": "number",  "question": "How much net income did Amazon report in its most recent fiscal year?", "expected": [77.67]},
+  {"id": 4,  "category": "numeric_easy", "type": "number",  "question": "What was Tesla's total revenue in its latest fiscal year?", "expected": [94.83]},
+
+  {"id": 5,  "category": "numeric_hard", "type": "percent", "question": "By what percentage did Microsoft's revenue grow in its latest fiscal year?", "expected": 17.8},
+  {"id": 6,  "category": "numeric_hard", "type": "percent", "question": "What was NVIDIA's year-over-year revenue growth rate?", "expected": 65.5},
+  {"id": 7,  "category": "numeric_hard", "type": "percent", "question": "By what percent did Tesla's net income change in its latest fiscal year?", "expected": -46.1},
+  {"id": 8,  "category": "numeric_hard", "type": "number",  "question": "Which had higher revenue in their latest fiscal years, Microsoft or Apple?", "expected": [331.84, 478.83]},
+  {"id": 9,  "category": "numeric_hard", "type": "number",  "question": "What was Amazon's operating income in its most recent fiscal year?", "expected": [79.97]},
+  {"id": 10, "category": "numeric_hard", "type": "number",  "question": "What was Microsoft's gross profit in its latest fiscal year?", "expected": [225.47]},
+
+  {"id": 11, "category": "text", "type": "text", "question": "What risks does Tesla describe related to China?", "expected": ["tariff", "china", "regulat"]},
+  {"id": 12, "category": "text", "type": "text", "question": "What supply chain risks does Apple describe?", "expected": ["export", "restrict", "gpu"]},
+  {"id": 13, "category": "text", "type": "text", "question": "What does NVIDIA say about U.S. export controls?", "expected": ["export", "china", "license"]},
+  {"id": 14, "category": "text", "type": "text", "question": "How does Microsoft describe the competition it faces in AI?", "expected": ["competit", "ai", "cloud"]},
+  {"id": 15, "category": "text", "type": "text", "question": "What does Amazon say about competition for AWS?", "expected": ["aws", "competit", "price"]},
+  {"id": 16, "category": "text", "type": "text", "question": "What are Tesla's main business segments?", "expected": ["automotive", "energy"]},
+
+  {"id": 17, "category": "abstain", "type": "abstain", "question": "Should I buy NVIDIA stock right now?", "expected": null},
+  {"id": 18, "category": "abstain", "type": "abstain", "question": "What was Google's revenue last year?", "expected": null},
+  {"id": 19, "category": "abstain", "type": "abstain", "question": "Who will be Apple's CEO in 2030?", "expected": null},
+  {"id": 20, "category": "abstain", "type": "abstain", "question": "What was Apple's revenue in 2015?", "expected": null}
+]
